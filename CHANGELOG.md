@@ -22,6 +22,23 @@ Please file a bug if you notice a violation of semantic versioning.
 
 ### Changed
 
+### Deprecated
+
+### Removed
+
+### Fixed
+
+### Security
+
+## [1.0.14] - 2026-12-06
+
+- TAG: [v1.0.14][1.0.14t]
+- COVERAGE: 100.00% -- 81/81 lines in 2 files
+- BRANCH COVERAGE: 100.00% -- 21/21 branches in 2 files
+- 76.92% documented
+
+### Changed
+
 - [kc] kettle-jem/template: updated 49 project files since the last release:
   - code and tests (1)
   - configuration (1)
@@ -48,17 +65,11 @@ Please file a bug if you notice a violation of semantic versioning.
 - kettle-jem-template-20261204-002 - Gated the `AGENTS.md` `autoload` loading
   guidance on Ruby `>= 3.2` (and single-threaded CLIs), recommending eager `require_relative` (`require` on `< 1.9.2`) for multi-threaded `< 3.2` or TruffleRuby libraries.
 
-### Deprecated
-
 ### Removed
 
 - kettle-jem-template-20261203-005 - Removed retired Tidelift funding links
   and badges; `SECURITY.md` now directs vulnerability reports to GitHub Private
   Vulnerability Reporting.
-
-### Fixed
-
-### Security
 
 ## [1.0.13] - 2026-11-17
 
@@ -252,7 +263,9 @@ Please file a bug if you notice a violation of semantic versioning.
 
 - TAG: [v1.0.0][1.0.0t]
 
-[Unreleased]: https://github.com/galtzo-floss/silent_stream/compare/v1.0.13...HEAD
+[Unreleased]: https://github.com/galtzo-floss/silent_stream/compare/v1.0.14...HEAD
+[1.0.14]: https://github.com/galtzo-floss/silent_stream/compare/v1.0.13...v1.0.14
+[1.0.14t]: https://github.com/galtzo-floss/silent_stream/releases/tag/v1.0.14
 [1.0.13]: https://github.com/galtzo-floss/silent_stream/compare/v1.0.12...v1.0.13
 [1.0.13t]: https://github.com/galtzo-floss/silent_stream/releases/tag/v1.0.13
 [1.0.12]: https://gitlab.com/galtzo-floss/silent_stream/-/compare/v1.0.11...v1.0.12
